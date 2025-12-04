@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.header {
+    background-color: #673AB7;
+    color: white;
+    text-align: center;
+}
+
+.title {
+    padding: 10px;
+}
+
+.nav,
+nav {
+    display: flex;
+    background-color: #fff;
+    padding: 3px;
+
+}
+
+.nav,
+a {
+    text-decoration: none;
+    list-style: none;
+    color: #757474;
+    justify-content: center;
+    padding: 15px;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+}
+
+.main-content {
+    flex: 2;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    flex: 1;
+    padding: 20px;
+}
+
+.sidebar section {
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 15px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h3 {
+    border-bottom: 2px solid #673AB7;
+    padding-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 8px;
+}
+
+.sidebar ul li a {
+    color: #673AB7;
+    text-decoration: none;
+}
+
+.learning-tip {
+    background-color: #ffe0b2;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-left: 5px solid #f57c00;
+}
+
+button {
+    background-color: #9c27b0;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
